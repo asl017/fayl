@@ -1,0 +1,103 @@
+.a{
+    width: 45px;
+    height: 45px;
+background: #458FF6;
+    border-radius: 50%;
+}
+.box{   
+    height: 50px;
+    position: relative;
+    display: flex;
+}
+.m1{
+ font-family: Mulish;
+font-weight: 700;
+font-size: 24px;
+line-height: 100%;
+letter-spacing: 0%;
+position: absolute;
+bottom: -1px;
+left: 65px;
+}
+.box1{
+    height: 50px;
+    position: relative;
+    display: flex;
+
+}
+.m2{
+    font-family: Mulish;
+font-weight: 400;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0%;
+list-style: none;
+}
+.m3{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+}
+.m4{
+    font-family: Mulish;
+font-weight: 400;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0%;
+list-style: none;
+}.m5{
+    font-family: Mulish;
+font-weight: 400;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0%;
+list-style: none;
+}.m6{
+    font-family: Mulish;
+font-weight: 400;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0%;
+list-style: none;
+}.m7{
+    font-family: Mulish;
+font-weight: 400;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0%;
+list-style: none;
+}
+.box2{
+    height: 500px;
+    
+}
+.box3{
+    height: 500px;
+    margin-bottom: 1px;
+}
+.m9{
+    font-family: Mulish;
+font-weight: 700;
+font-size: 48px;
+line-height: 56px;
+letter-spacing: 0%;
+}
+.m10{
+    font-family: Mulish;
+font-weight: 300;
+font-size: 21px;
+line-height: 32px;
+letter-spacing: 0%;
+}
+.a1{
+    width: 200px;
+    height: 56px;
+    border-radius: 35px;
+    background: #458FF6;
+
+}
+.m10{
+    width: 693;
+height: 598;
+}
